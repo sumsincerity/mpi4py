@@ -13,21 +13,18 @@ python3 -m venv .venv
 Последовательная версия:
 
 ```bash
-.venv/bin/python src/sequential.py --users 1 2 4 5 --topn 10
 python src/sequential.py --users 1 2 4 5 --topn 10
 ```
 
 Распределённая версия (4 процесса):
 
 ```bash
-mpiexec -n 4 .venv/bin/python src/mpi_cf.py --users 1 2 4 5 --topn 10
 mpiexec -n 4 python src/mpi_cf.py --users 1 2 4 5 --topn 10
 ```
 
 Бенчмарк ускорения:
 
 ```bash
-.venv/bin/python src/benchmark.py --procs 1 2 4 8 --users 1 2 4 5
 python src/benchmark.py --procs 1 2 4 8 --users 1 2 4 5
 ```
 
